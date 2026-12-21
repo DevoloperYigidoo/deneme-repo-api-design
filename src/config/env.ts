@@ -16,7 +16,7 @@ if(node_env === "production") {
 const envSchema = z.object({
     NODE_ENV: z.enum(["dev" , "test" , "production"]).default("dev"),
 
-    PORT: z.coerce.number().positive().int().default(4000),
+    PORT: z.coerce.number().positive().int().default(5000),
 
     DATABASE_URL:z.string().startsWith("postgresql"),
 
